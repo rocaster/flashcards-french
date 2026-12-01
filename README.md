@@ -1,6 +1,6 @@
 # French flashcards (A1–B2+)
 
-A tool for fixing French words and phrases in memory with flashcards. The project explores ways to study another language: French is shown with a Portuguese or English gloss, recorded audio, and, for part of the deck, a drawing.
+A tool for practicing French words and phrases with flashcards, to help them stick. The project explores ways to study another language: French is shown with a Portuguese or English gloss, recorded audio, and, for part of the deck, a drawing.
 
 ## How it was made
 
