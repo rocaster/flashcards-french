@@ -1,0 +1,18 @@
+Flashcards de Francês (A1 até B2+)
+
+1. Descompacte o arquivo .zip inteiro (não abra direto de dentro do zip).
+2. Abra o index.html no navegador (Chrome, Edge, Safari ou Firefox).
+3. Mantenha as pastas 'audio', 'images' e 'decor' ao lado do index.html.
+
+PT | EN (canto superior esquerdo): troca a página inteira e o par de idiomas,
+  Português–Francês ou Inglês–Francês (o áudio é sempre em francês). A escolha fica salva.
+Modos: 100 palavras, 200 palavras e Expressões. Para o Modo Imagens (o desenho é a pergunta),
+  toque no cartão ilustrado "la maison" ao lado do menu (no celular, logo abaixo de Modo).
+Desafio: escolha 1, 2 ou 3 minutos; cada Bom ou Fácil vale 1 ponto e o recorde fica salvo.
+Histórico e recordes ficam salvos só neste navegador e neste aparelho.
+Limpar os dados do navegador ou usar aba anônima apaga o histórico.
+
+Funciona sem internet. No celular, use um app gerenciador de arquivos que abra HTML no navegador.
+
+English: the PT | EN switch at the top left changes the whole page and the study pair
+(Portuguese–French or English–French). Tap the illustrated "la maison" card for Picture mode.
